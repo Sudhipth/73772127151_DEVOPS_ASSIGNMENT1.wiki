@@ -7,3 +7,7 @@
 ![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20201402.png)
 
 ## git pull - This command is used to pull the changes from remote to local repo that are made by other developers.
+![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20205948.png)
+
+## git commit - This command is used to move the changes to staged area.
+
