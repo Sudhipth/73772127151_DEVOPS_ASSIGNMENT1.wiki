@@ -25,3 +25,6 @@
 ![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20201043.png)
 
 ## Pull Requests
+![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20212611.png)
+
+## Branching - git branch
