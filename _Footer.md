@@ -1,4 +1,4 @@
-# 1 ) Illustrate the following GIT operations using local and remote (Github) repositories with the screenshots of your demonstration.
+![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20194832.png)# 1 ) Illustrate the following GIT operations using local and remote (Github) repositories with the screenshots of your demonstration.
 # Commands
 ## git clone - This command is used to clone the remote repository to local computer.
 ![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20184144.png)
@@ -27,4 +27,7 @@
 ## Pull Requests
 ![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20212611.png)
 
-## Branching - git branch
+## Branching - git branch and git checkout - Used to move the haed from one branch to another.
+![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20194832.png)
+
+## Merging and Merge conflicts
