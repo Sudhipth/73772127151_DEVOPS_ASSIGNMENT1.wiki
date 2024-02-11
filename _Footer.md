@@ -10,4 +10,7 @@
 ![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20205948.png)
 
 ## git commit - This command is used to move the changes to staged area.
+![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20195117.png)
+
+##  git log - This command is used to view the commits that are made.
 
