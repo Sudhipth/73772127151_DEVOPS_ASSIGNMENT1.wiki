@@ -16,4 +16,6 @@
 ![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20195816.png)
 
 ## git status - This command is used to view the status of the files(Staged,unstaged,modified..).
+![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20195731.png)
 
+## git reset - This command is used to reset the changes that are after a commit.
