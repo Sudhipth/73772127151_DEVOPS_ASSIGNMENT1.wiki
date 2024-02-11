@@ -4,3 +4,4 @@
 ![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20184144.png)
 
 ## git push - This command is used to push the changes from local to remote repository.
+![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20201402.png)
