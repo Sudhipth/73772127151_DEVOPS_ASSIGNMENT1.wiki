@@ -22,3 +22,6 @@
 ![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20200043.png)
 
 ## git stash - This command is used to temporarily save the changes in local that can be used afterwards.
+![](https://github.com/Sudhipth/73772127151_DEVOPS_ASSIGNMENT1/blob/main/Screenshot%202024-02-11%20201043.png)
+
+## Pull Requests
